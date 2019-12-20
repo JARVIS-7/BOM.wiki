@@ -1,6 +1,6 @@
 JARVIS-7 befindet sich augenblicklich noch in der Entwicklung und Erprobung.
 
-Es gelten folgende Lizenzbedingungen:
+Derzeit gelten folgende Lizenzbedingungen:
 
 * Die Software ist urheberrechtlich geschütztes Eigentum des Autors. 
 * Die Software darf nicht verändert, dekompiliert, disassembliert, entschlüsselt oder irgendwie anderweitig verändert werden. 
