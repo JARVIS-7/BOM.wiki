@@ -3,5 +3,5 @@ Willkommen im BOM wiki!
 Hier werden häufig gestellte Fragen beantwortet.
 
 * Warum gibt es JARVIS-7?
-* Welcher Lizenz unterliegt JARVIS-7?
+* [Welcher Lizenz unterliegt JARVIS-7?](https://github.com/JARVIS-7/BOM/wiki/Welcher-Lizenz-unterliegt-JARVIS-7%3F)
 * Wird JARVIS-7 closed-source bleiben?
