@@ -20,7 +20,3 @@ OK, ich gebe zu, dass mich auch die Aufgabe selbst gereizt hat.
 Und natürlich habe ich finanzielle Interessen. Ich benötige wie alle Menschen ein Einkommen und erhebe den Anspruch, für meine Arbeit bezahlt zu werden. Nicht auf Basis von Spenden, sondern mit einem festgelegten Betrag für eine zugesicherte Leistung. Anders als häufig spekuliert, sind die Lizenzgebühren für kleine Projekte in der Summe allerdings so gering, dass daraus leider kein ausreichendes Einkommen zu erzielen ist. Nicht für einen einzelnen Softwareentwickler und schon gar nicht für ein ganzes Schnapper-Team (dessen Nichtexistenz immer wieder in Frage gestellt wird).
 
 Und es gibt noch einen weiteren Grund, der leider etwas blöd pathetisch klingt. Ich bin hilfsbereit und empfinde Empathie. Ich kann verstehen wie es sich anfühlt auf etwas verzichten zu müssen, an das man sich in vielen Jahren gewöhnt hat. Für viele Menschen ist BOM seit Jahren ein fester Bestandteil ihres Alltags. Mit JARVIS-7 kann das so bleiben.
-
-
-
-PS: Norbert (B-O-M) und Lasse (hamstiglue) sind seit vielen Jahren für das BOM-Projekt verantwortlich. Sie haben unzählige Stunden geopfert um das Programm zu verbessern, zu dokumentieren und Support zu leisten. Der Quellcode dürfte nicht besonders viele Leser gefunden haben, aber er ist verständlich und gut geschrieben. Ich möchte an dieser Stelle meine Anerkennung und meinen Respekt bekunden.
